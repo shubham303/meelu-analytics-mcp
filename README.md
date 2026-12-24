@@ -4,6 +4,8 @@
 > our other open-source MCP servers.
 
 # meelu-analytics-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shubham303-meelu-analytics-mcp-fb4a9c15/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shubham303-meelu-analytics-mcp-fb4a9c15)
+
 
 **Ask your AI assistant real questions about your data — and get answers you can
 actually rely on.**
